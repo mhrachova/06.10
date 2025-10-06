@@ -1,0 +1,72 @@
+body {
+  background-color: #1a1a1a;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  margin: 20px;
+  text-transform: uppercase;
+}
+
+.karty {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.karta {
+  width: 400px;
+  background: #333;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 10px;
+
+}
+
+.karta img {
+  width: 300px;
+  height: auto;
+  border-radius: 5px;
+}
+
+
+.karta h2 {
+  color: #ffcc00;
+}
+
+
+table {
+  width: 90%;
+  margin: 40px auto;
+  border-collapse: collapse;
+}
+
+
+th, td {
+  border: 1px solid #555;
+  padding: 8px;
+}
+
+
+
+th {
+  background: #444;
+  font-weight: bold;
+}
+
+
+
+.white { background-color: #fff; color: #000; }
+.red { background-color: #f88; color: #000; }
+.blue { background-color: #88f; color: #000; }
+
+
+
+td:nth-child(2),
+td:nth-child(5),
+td:nth-child(8) {
+  font-weight: bold;
+}
